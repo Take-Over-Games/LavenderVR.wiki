@@ -17,9 +17,13 @@ cases, to fix this, go to Lavender at the top of the Unity window and press
  project is recommended.
 
 ## Create something:
+
 [Creating Worlds](creating-worlds)
+
 [Creating Avatars](creating-avatars)
+
 [Scripting](scripting)
 
 ### Then get it ingame:
+
 [Uploading Content](uploading-content)
