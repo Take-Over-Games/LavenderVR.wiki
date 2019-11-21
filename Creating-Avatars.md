@@ -2,7 +2,7 @@
 
 [Advanced Users](#For-Advanced-Users)
 
-## For Starters (Long Version):
+## For new creators
 
 Creating Avatars for Lavender requires a rigged character that Unity can use (a Humanoid character or any other Unity Mecanim viable rigged model), if such a model is available, creating an avatar is possible and can be done by first importing the 3d model into Unity by dragging and dropping it into the Project Folder, clicking on the model & then going to Rig, selecting “Humanoid” from the Animation Type then applying settings so the Avatar can be configured, then under Avatar Definition, select “Create From This Model” from the dropdown menu.
 This will switch Unity into the Rig Mapping mode, check if every bone is correctly assigned (If everything is green, things are likely good to go - depending on the character), scroll down on the very left side and press Apply/Done, assuming the model has been correctly configured, drag the model into the scene/hierarchy window and everything is good to go for the next step.
@@ -23,13 +23,6 @@ In most cases, the Hide Action does not need to be changed, only in certain case
 Visemes
 If our character in the scene has Visemes (pre-made mouth shapes required for lip sync), all we have to do is expand the prefab from the Unity Hierarchy found on the left side of the Editor and drag the character’s main mesh into the Viseme field, often this is called Body. If you have used a Blender addon called CATS to create these shapes, Lavender SDK script can auto-assign the Visemes for us. (Auto Assign by close enough name)
 If everything is correct, hit Quick Build Avatar, the file will be in the root of our Project Folder. We’re done!
-
-## For Advanced Users (Short Version): 
-1. Import your model, setup materials, add the Lavender SDK “Holdable”, “Grabbable” components to the model in your scene, make sure to have a rigidbody on your prop and a mesh collider to have physics, make a Prop Prefab by dragging the GameObject into the the Asset Folder, this is the prefab we will be using to create our Prop. 
-2. Make a new Prop Bundle by going to Create -> Lavender SDK -> Prop.
-3. Name the Prop within the Name Field of our Lavender Prop Asset
-4. Drag the Prop Prefab into the empty Prefab Field of our Lavender Prop Asset we’ve created
-5. Hit Package. We’re done!
 
 Now we just need to upload to our account on the website:
 [Uploading Content](uploading-content)
