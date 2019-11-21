@@ -4,6 +4,8 @@ Lavender is a massive community-driven social sandbox game akin to games such as
 [Content Creation](content-creation)
 
 Useful links:
+
 [What is Unity DOTS?](https://unity.com/dots)
+
 [Unity Hub](https://unity3d.com/get-unity/download)
 
