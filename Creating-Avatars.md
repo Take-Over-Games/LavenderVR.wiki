@@ -10,12 +10,15 @@ This will switch Unity into the Rig Mapping mode, check if every bone is correct
 
 ### Materials
 Setting up Materials is required for the Avatar model to shade properly, if the model has already had materials setup in a 3d modelling suite such as Blender, Maya, 3DSMax, then it is possible to extract those materials. This is done by going to the same page as the Model Setup, clicking on the Materials tab and clicking on “Extract Materials”, choose a folder within the models Project Folder. In the material folder, select each material one by one and assign the texture(s) corresponding to the Material, if everything is setup correctly, you should see the changes reflected within the scene, assuming that the Model is present in the current scene.
-Note: If the Standard shader material setup does not look satisfactory for an Anime/Cartoon style character, you may download a open-source toon shader. Here are two that should work with the latest version of Unity: https://github.com/HugoZink/NoeNoeShaderEdits | https://github.com/poiyomi/PoiyomiToonShader  For the new Unity Scriptable Render Pipelines such as HDRP/URP, a Shader Graph shader will be linked here on a later date.
-Avatar Setup
+Note: If the Standard shader material setup does not look satisfactory for an Anime/Cartoon style character, you may download a open-source toon shader. Here are two that should work with the latest version of Unity: 
+[NoeNoe](https://github.com/HugoZink/NoeNoeShaderEdits) 
+[Poiyomi](https://github.com/poiyomi/PoiyomiToonShader) 
+For the new Unity Scriptable Render Pipelines such as HDRP/URP, a Shader Graph shader will be linked here on a later date.
+### Avatar Setup
 This is the final step within Unity, to setup your Avatar for Lavender, click on your model, on the very right side click “Add Component” and search for “Avatar” and press Enter. This should add the Lavender SDK Avatar component to the character, this is a required component. Within this Script, we have to setup the View Offset and Mouth Offset and assign our Visemes, once this is done we can hit Quick Build Avatar to create it. 
 The View Offset is used as the point of view position of our character, usually this point is positioned in between our characters eyes with a depth that matches this.
 The Mouth Offset is used as the audio position of our character, this is from where a sound will be heard from when a player talks.
-Avatar Head
+### Avatar Head
 In most cases, the Hide Action does not need to be changed, only in certain cases such as when our character has their face or head model separated from the body we may need to use Toggle Mesh instead of Scale Head Down and move the model into the selection field, advanced users are also able to use the Shape Key function.
 Visemes
 If our character in the scene has Visemes (pre-made mouth shapes required for lip sync), all we have to do is expand the prefab from the Unity Hierarchy found on the left side of the Editor and drag the character’s main mesh into the Viseme field, often this is called Body. If you have used a Blender addon called CATS to create these shapes, Lavender SDK script can auto-assign the Visemes for us. (Auto Assign by close enough name)
@@ -23,7 +26,7 @@ If everything is correct, hit Quick Build Avatar, the file will be in the root o
 
 ## For Advanced Users (Short Version): 
 1. Import your model, setup materials, add the Lavender SDK “Holdable”, “Grabbable” components to the model in your scene, make sure to have a rigidbody on your prop and a mesh collider to have physics, make a Prop Prefab by dragging the GameObject into the the Asset Folder, this is the prefab we will be using to create our Prop. 
-2. Make a new Prop Bundle by going to Create -> LavenderSDK -> Prop.
+2. Make a new Prop Bundle by going to Create -> Lavender SDK -> Prop.
 3. Name the Prop within the Name Field of our Lavender Prop Asset
 4. Drag the Prop Prefab into the empty Prefab Field of our Lavender Prop Asset we’ve created
 5. Hit Package. We’re done!
