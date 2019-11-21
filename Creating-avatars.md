@@ -1,1 +1,0 @@
-How to create a avatar - blender to unity to lavender.
