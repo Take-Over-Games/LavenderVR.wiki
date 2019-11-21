@@ -1,4 +1,4 @@
-#Before you get Started
+# Before you get Started
 To create content for Lavender, first we need the Lavender SDK. If you’ve 
 bought the game on Steam, the SDK can be found within the Steam Library of your
  account, search for “Lavender SDK”. Double clicking it will open the folder 
@@ -16,10 +16,10 @@ cases, to fix this, go to Lavender at the top of the Unity window and press
  and a folder for materials, animations, scripts, sounds within each model 
  project is recommended.
 
-##Create something:
+## Create something:
 [Creating Worlds](creating-worlds)
 [Creating Avatars](creating-avatars)
 [Scripting](scripting)
 
-###Then get it ingame:
+### Then get it ingame:
 [Uploading Content](uploading-content)
