@@ -16,6 +16,14 @@ cases, to fix this, go to Lavender at the top of the Unity window and press
  and a folder for materials, animations, scripts, sounds within each model 
  project is recommended.
 
+Lavender is currently on `Unity 2019.3.0b12`
+
+We highly suggest using [Unity Hub](https://unity3d.com/get-unity/download) in order to manage your unity installs.
+Simply hit add, scroll to the bottom for beta & alpha versions, select the right one, then hit the checkmarks on
+* Linux Mono
+* Android
+
+
 ## Create something:
 
 [Creating Worlds](creating-worlds)
