@@ -1,9 +1,9 @@
-#Uploading Content
+# Uploading Content
 
 
-##Registering on LavenderVR.com
+## Registering on LavenderVR.com
 
-To upload content officially we need to register for an account on LavenderVR.com, this can be done by going to https://lavendervr.com/Account/Register
+To upload content officially we need to register for an account on [Lavender's Website](https://LavenderVR.com), this can be done by going to [Register New account](https://lavendervr.com/Account/Register)
 Fill out your Email, Username, Password.
 The Email is used to login into the official public galaxy.
 The Username is not unique and can be changed at any time, this is the display name that others see.
@@ -11,16 +11,16 @@ Make sure you use the right email to register as we’ll be using this to link o
 Make sure to confirm the email, be sure to check Spam section of your email provider if you have not immediately received an email after registering. 
 If you are having any difficulties registering, you may reach out to us over email at support@takeovergames.com or through our Discord Server at [Discord Invite](https://discord.gg/fWHjNfg)
 
-##Logging on LavenderVR.com
+## Logging on LavenderVR.com
 
-Now that we’ve registered and confirmed our email, we can sign in, and start uploading content by going to https://lavendervr.com/Content/Upload
+Now that we’ve registered and confirmed our email, we can sign in, and start uploading content by going to [Content/Upload](https://lavendervr.com/Content/Upload)
 This is where we’ll be uploading our content, to do this, drag the file onto the Browse button from Explorer or browse to the file, Name our content, decide if our content is going to be Private or Public, give it a Description and select the right content type for it (Avatar, World, Prop, Gamemode), add a Picture that will be shown in-game to others and hit Upload.
 Managing Content
 
 
-##Updating Content on LavenderVR.com
+## Updating Content on LavenderVR.com
 
-To update our content, we first have to go to https://lavendervr.com/Content/MyUploads
+To update our content, we first have to go to [My Uploads](https://lavendervr.com/Content/MyUploads)
 Here we’ll find everything we’ve uploaded, we can search through it, we can select the Content Type (All, Avatar, World, Prop, Gamemode) and we can order it by (Date Added, Name, Type).
 
 Find the content you wish to update and hit Edit, this will bring up the page for it, browse to the updated Asset file and hit Upload. 
