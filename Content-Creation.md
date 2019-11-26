@@ -1,4 +1,12 @@
 # Before you get Started
+
+Lavender is currently on `Unity 2019.3.0b12`
+
+We highly suggest using [Unity Hub](https://unity3d.com/get-unity/download) in order to manage your unity installs.
+Simply hit add, scroll to the bottom for beta & alpha versions, select the right one, then hit the checkmarks on
+* Linux Mono
+* Android
+
 To create content for Lavender, first we need the Lavender SDK. If you’ve 
 bought the game on Steam, the SDK can be found within the Steam Library of your
  account, search for “Lavender SDK”. Double clicking it will open the folder 
@@ -15,13 +23,6 @@ cases, to fix this, go to Lavender at the top of the Unity window and press
  purposes, a folder structure example such as “Assets/Avatars/modelname/model.fbx” 
  and a folder for materials, animations, scripts, sounds within each model 
  project is recommended.
-
-Lavender is currently on `Unity 2019.3.0b12`
-
-We highly suggest using [Unity Hub](https://unity3d.com/get-unity/download) in order to manage your unity installs.
-Simply hit add, scroll to the bottom for beta & alpha versions, select the right one, then hit the checkmarks on
-* Linux Mono
-* Android
 
 
 ## Create something:
