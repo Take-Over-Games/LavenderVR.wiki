@@ -1,6 +1,6 @@
 # Before you get Started
 
-Lavender is currently on `Unity 2019.3.0b12`
+Lavender is currently on `Unity 2019.3.0f1`
 
 We highly suggest using [Unity Hub](https://unity3d.com/get-unity/download) in order to manage your unity installs.
 Simply hit add, scroll to the bottom for beta & alpha versions, select the right one, then hit the checkmarks on
