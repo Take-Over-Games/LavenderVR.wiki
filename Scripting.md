@@ -9,8 +9,7 @@ multiple includes is allowed, there will be a gamemode structure to work from.
 [Uploading Content](uploading-content)
 
 Temp export of the api, will be updated more soon
-`
-LuaAPI
+`LuaAPI
 Core lua api that can be accessed under the global table called "api"
 Exported Type:LuaAPI
 Void Print ( message  )
@@ -71,6 +70,4 @@ Example:
 ComponentRef
 Safe handle to a Component on a gameobject returned by various api methods
 Exported Type:ComponentRef
-
-
 `
