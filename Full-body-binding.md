@@ -1,4 +1,4 @@
-To enabled and use full body binding, you will first need to setup your trackers 'roles' in steam Manage Trackers interface
+To enable and use full body binding, you will first need to setup your trackers 'roles' in steam Manage Trackers interface.
 You will need one tracker set as waist, one set as left foot, and one as right.
 In the future we will be supporting more tracking points, but maybe not though this mechanism.
 
